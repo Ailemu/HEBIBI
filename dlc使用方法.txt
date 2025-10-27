@@ -1,0 +1,5 @@
+用工具注入补丁后把dlc的文件复制进游戏目录里，因为dlc的衣服内容是额外的文件，不然名称会只显示格子
+
+百度网盘链接：https://pan.baidu.com/s/1a_Jijyvu7z6XrnKutUJ4PA?pwd=hi8u 提取码: hi8u
+
+夸克网盘链接：https://pan.quark.cn/s/d967d279521f
